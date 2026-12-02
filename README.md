@@ -2,6 +2,10 @@
 
 A small personal finance app that runs on your own computer. You use it in the browser; Claude uses it over MCP; Telegram gets your recaps. Built on [BrudOS](https://github.com/rahatarch/brud).
 
+![The Overview page: balance per wallet, income and spending for the month, quick add, spending by category, a six-month cash flow chart, budgets and recent entries](docs/screenshot.png)
+
+*The Overview page, shown with made-up sample data.*
+
 ## Start it
 
 Needs Node.js 22.13 or newer. On a fresh copy, run `npm install` once first.
