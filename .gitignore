@@ -1,0 +1,8 @@
+node_modules
+.brud
+*.log
+.DS_Store
+# personal financial data and the Telegram bot token
+data/
+# BrudOS reference documentation that came with the folder, not part of this app
+docs-next/

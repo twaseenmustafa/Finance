@@ -1,0 +1,10 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "finance",
+      "url": "http://localhost:4747",
+      "port": 4747
+    }
+  ]
+}

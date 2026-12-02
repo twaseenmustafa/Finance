@@ -1,0 +1,28 @@
+{
+  "name": "brudos",
+  "version": "0.1.0",
+  "description": "Personal finance tracker on BrudOS, usable by hand and by Claude over MCP",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/server.mjs",
+    "autostart": "node scripts/autostart.mjs",
+    "call": "brud call --option ledger.db=data/ledger.db --option recap.file=data/telegram.json --cap finance:read --cap finance:write",
+    "test": "node --disable-warning=ExperimentalWarning --test --test-concurrency=1 \"test/**/*.test.mjs\"",
+    "doctor": "brud doctor --option ledger.db=:memory: --option recap.file=:memory:",
+    "check": "brud check --option ledger.db=:memory: --option recap.file=:memory:",
+    "inspect": "brud inspect --option ledger.db=:memory: --option recap.file=:memory:"
+  },
+  "dependencies": {
+    "@brud/kernel": "^0.0.2",
+    "@brud/sdk": "^0.0.2",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@brud/cli": "^0.0.2"
+  }
+}
